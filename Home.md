@@ -59,7 +59,7 @@ Table of Content3
 7Other Notes9
 ￼
  
-1	Introduction
+#1	Introduction
 
 Incremental game merupakan  game incremental (clicker)  dimana player bertujuan untuk mengupgrade setiap  resource yang ada untuk selalu memajukan progress-nya. Di sini digunakan elemen tap-tap untuk menghasilkan gold yang memperkaya player. Dalama game ini pemain diharuskan men tap koin untuk mendapatkan gold . semakin banyak gold player ,semakin besar player mendapatkan achievement..
 1.1	Purpose & Objective
@@ -78,11 +78,12 @@ Pada game ini akan diimplementasikan fitur-fitur berikut :
 
 
 
-2	Technical Overview
+#2	Technical Overview
 2.1	Target System Requirements
 Platform/OS: Android 10.0 Api level 29
 RAM:512
 2.2	Tools Used 
+
 | | | |
 |Users |	Tool	 | Use |
 |.....|........|.......|
