@@ -114,27 +114,56 @@ Table of Content3
  
 #1	Introduction
 
+
 Incremental game merupakan  game incremental (clicker)  dimana player bertujuan untuk mengupgrade setiap  resource yang ada untuk selalu memajukan progress-nya. Di sini digunakan elemen tap-tap untuk menghasilkan gold yang memperkaya player. Dalama game ini pemain diharuskan men tap koin untuk mendapatkan gold . semakin banyak gold player ,semakin besar player mendapatkan achievement..
+
+
 1.1	Purpose & Objective
+
+
 Game incremental game ini ditargetkan kepada pemain yang suka melakukan tap untuk mendapat achievement di sela sela kegiatan . game ini bisa dimainkan kapanpun dan dimanapun  karena game ini merupakan game santai. 
 Target utama dalam game ini adalah pemain harus men tap koin sebanyak mungkin supaya jumlah gold semakin banyak  sehingga bisa upgrade dan membuka achievement baru dan meningkatkan progress didalam game yang dimainkan.
 
 
 1.2	Project Scope
+
+
 Pada game ini akan diimplementasikan fitur-fitur berikut :
+
+
 •	Bagaimana Menggunakan Canvas UI dan komponennya. 
-•	Membuat sistem Auto Collect Resource pada Incremental Game. 
-•	Membuat sebuah Singleton pada script. 
-•	Membuat fungsi Tap tap untuk collect resource beserta angka output yang ditampilkan. 
+
+
+•	Membuat sistem Auto Collect Resource pada Incremental Game.
+
+ 
+•	Membuat sebuah Singleton pada script.
+
+ 
+•	Membuat fungsi Tap tap untuk collect resource beserta angka output yang ditampilkan.
+
+ 
 •	Mengimplementasi fitur Unlock dan Upgrade Resource. 
+
+
 •	Memahami cara kerja dan implementasii Achievement dalam  Game.
 
 
 
+
+
 #2	Technical Overview
+
+
 2.1	Target System Requirements
+
+
 Platform/OS: Android 10.0 Api level 29
+
+
 RAM:512
+
+
 2.2	Tools Used 
 
 
