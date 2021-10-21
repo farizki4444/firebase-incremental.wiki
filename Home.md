@@ -194,44 +194,80 @@ Game ini akan dibuat menggunakan unity2d  game  engine. Physics dalam game pun a
  
 
 3	Technical Feature
+
+
 3.1	Penggunaan canvas UI
+
+
 Pada game  pasti terdapat tampilan Ui untuk menambah kesan yang lebih menarik. Dalam game ini saat tap koin maka akan ada jumlah gold , gold tiap detik dan tampilan tambah koin saat men tap koin di tampilannya.  UI ini digunakan juga dalam menampilkan resource dan achievement dan tampilan info bahwa resource telah terbuka
 
 3.1.1	Implementation   - canvas
+
+
 Setiap game yang dibuat akan ada UI didalamnya. UI ini awalnya akan ada  canvas yang didalamnya diberi image,button,scroll bar, panel  untuk menampilkan apa yang akan ditampilkan didalam game seperti jumlah gold, achievement, keterangan tap tiap second dan lainnya.
 
 3.1.2	Solution 2
+
+
 Membuat script untuk mensimulasikan UI seperti canvas ,button dan panel  agar bisa muncul dalam kondisi tertentu serta menambahkan script tersebut ke objek yang akan dimunculkan. Misal achievement selanjutnya akan muncul jika  achievement sebelumnya telah dibuka
+
 3.1.3	Selected Implementation
+
 
 Canvas  akan digunakan untuk mensimulasikan  tampilan yang akan muncul di game. Canvas akan menjadi wadah untuk button, image , panel, dan lainnya untuk muncul ditampilan . dalam canvas , scale dapat mengikuti  ukuran size yang telah ditentukan  supaya tampilan ui sesuai dengan platform dan tidak aneh saat di build
 
 3.2	Auto collect resource
+
+
 Pada game ini akan dibuat auto collect resource  yaitu untuk menambahkan gold secara otomatis sesuai jumlah gold/second saat tidak di tap 
 3.2.1	Implementation  canvas text  
 auto collect resource dapat ditampilkan menggunakan canvas text . canvas text nantinya akan menampung resource yang masuk sehingga jumlah gold bertambah
+
+
 3.2.2	Solution 2
+
 
 Membuat script untuk mensimulasikan canvas text agar bisa muncul dalam kondisi tertentu serta menambahkan script tersebut ke objek yang akan dimunculkan. 
 
 3.2.3	Selected Implementation
+
+
 Canvas  text akan mensimulasikan tampilan gold bertambah untuk mengetahui bahwa auto collect resource berjalan.  Bertambahnya gold akan dibantu dengan script yang telah dibuat dan ditaruh dibagian gold. Dalam canvas text bisa diatur ukuran dan posisi tulisan.
 
 
 3.3	Upgrade  achievement 
+
+
 Pada game ini akan dibuat  fitur upgrade achievement dan resource. Upgrade resource ini dapat dilakukan apabila jumlah gold mencukupi . saat resource di upgrade maka setiap koin di tap jumlah koinnya lebih banyak bertambah.
-3.3.1	Implementation  canvas image  
+
+
+3.3.1	Implementation  canvas image 
+
+ 
 Upgrade achievement dapat ditampilkan menggunakan canvas image . canvas image nantinya akan menampilkan achievement yang dapat di tap untuk di upgrade
+
+
 3.3.2	Solution 2
+
 
 Membuat script untuk mensimulasikan canvas image agar bisa muncul dalam kondisi tertentu serta menambahkan script tersebut ke objek yang akan dimunculkan. 
 
+
 3.3.3	Selected Implementation
+
+
 Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan bertambah levelnya. Tampilan achievement akan dibantu dengan script yang telah dibuat dan ditaruh dibagian achievement pop up. Dalam canvas image bisa diatur warna dan posisinya.
 
+
 3.4	Unlock resource dan achievement
+
+
 Pada game ini akan dibuat  fitur unlock achievement dan resource. Unlock  resource ini dapat dilakukan apabila jumlah gold mencukupi . saat resource di unlock  maka setiap koin di tap jumlah koinnya lebih banyak bertambah.
+
+
 3.4.1	Implementation  canvas image
+
+
 Unlock resource dan achievement  dapat ditampilkan menggunakan canvas image . canvas image nantinya akan menampilkan achievement yang dapat di tap untuk di buka atau di unlock
 
 
@@ -239,15 +275,20 @@ Unlock resource dan achievement  dapat ditampilkan menggunakan canvas image . ca
 
 3.4.2	Solution 2
 
+
 Membuat script untuk mensimulasikan canvas image agar bisa muncul dalam kondisi tertentu serta menambahkan script tersebut ke objek yang akan dimunculkan. 
 
 3.4.3	Selected Implementation
+
+
 Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan muncul achievement lain dan achievement yang di klik akan terbuka. Tampilan achievement akan dibantu dengan script yang telah dibuat dan ditaruh dibagian achievement pop up. Dalam canvas image bisa diatur warna dan posisinya.
 
 
 
 
 4	Technical Design
+
+
 4.1	Class Diagram
 
  
@@ -258,6 +299,8 @@ Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan mun
 
 
 5	Administrative Data
+
+
 5.1	Server
 Item	Value	Note
 Host IP		
@@ -280,16 +323,27 @@ Username
 Password		
 
 6	Reusable Codes
+
+
 Dokumentasikan seluruh reusable code dalam project bila ada.
 
 6.1	Modul A
+
+
 6.1.1	Description
+
+
 Modul ini digunakan untuk mengimplementasikan dsb
+
+
 Modul ini terdiri dari class bernama 
 
 6.1.2	How to Use
 
 
+
 7	Other Notes
+
+
 Notes lain yang perlu dicatat dalam project yang ada.
 
