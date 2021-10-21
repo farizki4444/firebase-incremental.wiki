@@ -31,7 +31,7 @@ Time	Ver	Author	Changes/improvement
 
 
  
-Table of Content
+####Table of Content
 Template Version history1
 Content version history2
 Table of Content3
