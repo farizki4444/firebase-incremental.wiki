@@ -97,7 +97,7 @@ Game ini akan dibuat menggunakan unity2d  game  engine. Physics dalam game pun a
 2.4	File Format
 
 |File type	| Extension	| Description|
-|.....|........|.......|
+| ----- | ----- | ------- |
 |asset|	.png |	 Image use in game|
 |Code Script	| .cs	| Game script|
 		
