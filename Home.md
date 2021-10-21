@@ -84,7 +84,7 @@ Platform/OS: Android 10.0 Api level 29
 RAM:512
 2.2	Tools Used 
 
-| | | |
+
 | Users | Tool | Use |
 | ----- | ----- | ------- |
 | prog | Java sdk | jdk_v1.8.0 and jre_v1.8.0 |
