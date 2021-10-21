@@ -105,7 +105,7 @@ Game ini akan dibuat menggunakan unity2d  game  engine. Physics dalam game pun a
 2.5	Technical Code
 2.5.1	Technical specification
 |Type	|Description|
-|.....|........|
+| ----- | ----- |
 |Platforming	|Android Mobile|
 |Programming Language:|	C#|
 
