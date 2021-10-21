@@ -85,10 +85,10 @@ RAM:512
 2.2	Tools Used 
 
 | | | |
-|Users |	Tool	 | Use |
-|.....|........|.......|
-| prog | Java sdk	| jdk_v1.8.0 and jre_v1.8.0|
-|prog |	unity	|Versi 2018.3.3f1|
+| Users |	Tool | Use |
+| ..... | ........ | ....... |
+| prog | Java sdk | jdk_v1.8.0 and jre_v1.8.0 |
+| prog | unity	| Versi 2018.3.3f1 |
 | | | |
 
 2.3	Engines & Middleware
