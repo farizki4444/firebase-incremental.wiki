@@ -1,4 +1,4 @@
-Technical Design Document
+
  [Incremental Game]
 
 
@@ -293,7 +293,7 @@ Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan mun
 
  
 4.2	Activity Diagram
- ![](images/github-ki.png)
+![](https://github.com/farizki4444/firebase-incremental/blob/main/activity%20diagram%20incremental%20game%20ch%209.drawio.png)Technical Design Document
 
 
 
