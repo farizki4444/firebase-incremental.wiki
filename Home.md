@@ -1,4 +1,6 @@
 
+Technical Design Document
+
  [Incremental Game]
 
 
@@ -26,8 +28,8 @@ Content version history
 
 |Time	|Ver	|Author	|Changes/improvement|
 | ----- | ----- | ------- | ------- |
-| | | | |
-| | | | |
+| 03/10/2021 |0.1 | farizki hermawan| push |
+|02/11/2021 |0.1 | farizki hermawan | push update class and activity diagram |
 			
 			
 			
@@ -291,10 +293,14 @@ Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan mun
 
 4.1	Class Diagram
 
+
+![](https://github.com/farizki4444/firebase-incremental/blob/main/class%20diagram%20TDD%20INCREMENTAL.drawio.png)# 
+
  
 4.2	Activity Diagram
-![](https://github.com/farizki4444/firebase-incremental/blob/main/activity%20diagram%20incremental%20game%20ch%209.drawio.png)Technical Design Document
 
+
+![](https://github.com/farizki4444/firebase-incremental/blob/main/activity%20diagram%20incremental%20game%20ch%209.drawio.png)
 
 
 
