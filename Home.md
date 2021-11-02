@@ -307,26 +307,14 @@ Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan mun
 5	Administrative Data
 
 
-5.1	Server
-Item	Value	Note
-Host IP		
-Domain name		
-Username		
-Password		
-5.2	Database
-Item	Value	Note
-Host IP		
-Domain name		
-Server username		
-Sserver password		
-DB username		
-DB password		
-5.3	Other
-Item	Value	Note
-Google store account		
-Apple developer id		
-Username		
-Password		
+5.1	
+
+| item | value | note |
+| ----- | ----- | ------- |
+| firebase account | hermawanfarizki4444@gmail.com | akun gmail firebase | 
+| domain name | https://console.firebase.google.com/project/dilo-incrementalgame-a6279/storage/dilo-incrementalgame-a6279.appspot.com/files| domain akses storage firebase|
+|username | farizki4444 | username firebase |
+|password | farizki1234 |password firebase |
 
 6	Reusable Codes
 
