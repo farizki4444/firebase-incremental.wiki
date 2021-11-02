@@ -293,7 +293,7 @@ Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan mun
 
  
 4.2	Activity Diagram
- 
+ ![](images/github-ki.png)
 
 
 
