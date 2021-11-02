@@ -319,25 +319,21 @@ Canvas  image akan mensimulasikan tampilan achievement yang jika di tap akan mun
 6	Reusable Codes
 
 
-Dokumentasikan seluruh reusable code dalam project bila ada.
-
-6.1	Modul A
-
-
 6.1.1	Description
 
 
-Modul ini digunakan untuk mengimplementasikan dsb
+di dalam modul ini berisi mengenai gameplay dari game incremental.  dalam game ini  banyak fitur seperti kontrol achievement, pengaturan tap tap ,pengaturan achievement dan penambahan gold. didalamnya terdapat script game manager.cs untuk mengatur game. 
 
 
-Modul ini terdiri dari class bernama 
 
 6.1.2	How to Use
 
+
+dalam game ini pemain akan melakukan tap tap pada koin yang tersedia. apabila koin telah terkumpul maka pemain  bisa membuka atau upgrade achievement. achievement yang terbuka atau di upgrade akan meningkatkan jumlah koin tiap tap tap. koin juga akan otomatis bertambah saat kita tidak tap koin. 
 
 
 7	Other Notes
 
 
-Notes lain yang perlu dicatat dalam project yang ada.
+
 
